@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import logo from "@/public/logo.jpg";
 import Image from "next/image";
+import Link from "next/link";
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false)
     const [scrolled, setScrolled] = useState(false)
@@ -52,9 +53,9 @@ const Navbar = () => {
                             transition={{ duration: 0.3 }}
                             whileHover={{ scale: 1.10 }}
                         >
-                            <a href={item.href} className="text-sm font-semibold text-gray-300 hover:text-white transition-all duration-300 px-1">
+                            <Link href={item.href} className="text-sm font-semibold text-gray-300 hover:text-white transition-all duration-300 px-1">
                                 {item.label}
-                            </a>
+                            </Link>
                         </motion.div>
                     ))}
                 </nav>
